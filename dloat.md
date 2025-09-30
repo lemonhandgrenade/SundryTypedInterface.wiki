@@ -1,1 +1,1 @@
-dloat
+Also known as Decimal Float and pronounced D-loat (or dloat for aliens who can actually say it). A dloat will always have a value less than 1 and if the value should exceed 1, the digits are pushed back to be behind the decimal point.
